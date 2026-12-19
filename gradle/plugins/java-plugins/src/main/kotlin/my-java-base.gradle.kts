@@ -5,5 +5,5 @@ plugins {
     id("com.diffplug.spotless")
 }
 java {
-    toolchain.languageVersion.set(JavaLanguageVersion.of(21))
+    toolchain.languageVersion.set(JavaLanguageVersion.of(25))
 }
