@@ -1,4 +1,6 @@
+// this is "my-java-library" convention plugin
+
 plugins {
-    id("my-java-library")
+    id("java-library")
     id("my-java-base")
 }

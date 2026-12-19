@@ -1,4 +1,4 @@
-// this is "my-java-base" plugin
+// this is "my-java-base" convention plugin
 
 plugins {
     id("java")
