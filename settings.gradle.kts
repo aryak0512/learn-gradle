@@ -17,7 +17,7 @@ pluginManagement {
     repositories.gradlePluginPortal()
     repositories.google()
     // local plugins
-    //includeBuild("/gradle/plugins")
+    includeBuild("gradle/plugins")
 }
 
 // modules in this project

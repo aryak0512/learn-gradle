@@ -1,4 +1,4 @@
-rootProject.name = "learn-gradle"
+rootProject.name = "java-plugins"
 
 // places to pull dependencies from
 dependencyResolutionManagement {
